@@ -2,7 +2,7 @@ fn main() {
     let windows = tauri_build::WindowsAttributes::new().app_manifest(
         r#"
         <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
-          <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+
             <dependency>
                 <dependentAssembly>
                 <assemblyIdentity
@@ -15,12 +15,14 @@ fn main() {
                 />
                 </dependentAssembly>
             </dependency>
+
+            <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
             <security>
-              <requestedPrivileges>
+                <requestedPrivileges>
                 <requestedExecutionLevel level="requireAdministrator" uiAccess="false" />
-              </requestedPrivileges>
+                </requestedPrivileges>
             </security>
-          </trustInfo>
+            </trustInfo>
         </assembly>
         "#,
     );
