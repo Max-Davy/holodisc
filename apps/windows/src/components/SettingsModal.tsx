@@ -147,6 +147,17 @@ export function SettingsModal({
                 <IconArrowUpRight size={11} />
               </button>
             </div>
+
+            <div className="segmented segmented-1">
+              <button
+                type="button"
+                className="btn btn-compact"
+                onClick={() => void openExternalUrl("https://github.com/Max-Davy/holodisc/")}
+              >
+                <span>Windows build by Max Davy</span>
+                <IconArrowUpRight size={11} />
+              </button>
+            </div>
           </div>
         </div>
       </div>
